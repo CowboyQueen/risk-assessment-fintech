@@ -15,7 +15,7 @@ This project is Project 5 of Get Hired Month from the GRC Engineering Club.
 | The job asks for | Where it is |
 |---|---|
 | Running risk assessments | The methodology and the risk register |
-| Evaluating whether controls work | Inherent and residual scores for every risk, with the current controls listed |
+| Evaluating whether controls work | Inherent, residual and target scores for every risk, with the current controls listed |
 | Applying GLBA, CCPA and GDPR | The regulatory applicability section of the methodology, a regulatory link on every risk, and the framework mapping |
 | Communicating risk to leadership | The executive summary |
 | Making and documenting risk decisions | The formal risk acceptance for R-08 |
@@ -27,7 +27,7 @@ This project is Project 5 of Get Hired Month from the GRC Engineering Club.
 | [00-company-profile.md](00-company-profile.md) | The fictional company: what it does, its people, technology, vendors and data |
 | [01-methodology.md](01-methodology.md) | How risks are scored and treated: likelihood and impact scales, risk appetite, acceptance rules, regulatory applicability |
 | [02-assets-and-data.md](02-assets-and-data.md) | Systems in scope ranked by criticality, and data types by sensitivity |
-| [risk-register.csv](risk-register.csv) | 11 risks with owners, controls, inherent and residual scores, treatments and due dates |
+| [risk-register.csv](risk-register.csv) | 11 risks with owners, controls, inherent, residual and target scores, treatments and due dates |
 | [03-risk-acceptance.md](03-risk-acceptance.md) | The formal acceptance of R-08, with rationale, compensating controls, sign-off and review date |
 | [04-executive-summary.md](04-executive-summary.md) | One page for leadership |
 | [05-framework-mapping.md](05-framework-mapping.md) | Every risk mapped to NIST CSF 2.0, NIST SP 800-53, ISO 27001 and 27002, SOC 2, GLBA, CCPA and CPRA, GDPR, plus the AI risk under the NIST AI RMF and ISO 42001 |
