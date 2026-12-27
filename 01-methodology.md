@@ -53,10 +53,11 @@ The financial thresholds are set against annual revenue of about $9 million. A $
 | 10 to 16 | High |
 | 20 to 25 | Critical |
 
-Each risk gets two scores.
+Each risk gets three scores.
 
 - **Inherent risk:** the score with no controls in place
 - **Residual risk:** the score with today's controls, which is the one used for decisions
+- **Target risk:** the expected score once the treatment plan is finished. Most treatments lower likelihood. Impact only drops when the fix limits the damage, such as a tested restore. An accepted risk keeps its residual score as its target.
 
 ## Risk appetite
 
