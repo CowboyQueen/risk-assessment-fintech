@@ -38,6 +38,14 @@ This acceptance must be reviewed before its review date if any of these happen. 
 
 Two of the four reach the risk owner on their own. The other two depend on people who never open the risk register, so they get a step in a process those people already follow.
 
+Each step is read by someone who has never heard of R-08, so it says why it matters, not just who to call. This is the wording each one uses:
+
+| Where the step lives | What it says |
+|---|---|
+| Contract review | Any uptime promise above 99.5 percent needs CTO approval before signing. Our platform runs in one Azure region and is built for 99.5 percent, so promising more could put us in breach of contract during a regional outage. |
+| Quarterly finance close | If annual revenue passes $20 million, tell the CTO. We run in one Azure region to save money, and at $20 million a second region becomes affordable, so that decision needs another look. |
+| Incident review template | Does this affect an accepted risk? Some risks were accepted on the bet that they were unlikely. If one just happened, the bet needs another look. |
+
 ## Actions while the risk is accepted
 
 | Action | Owner | Due |
