@@ -27,12 +27,16 @@ A full-region Azure outage lasting more than a day is rare. The likely cost of o
 
 ## Conditions that end this acceptance early
 
-This acceptance must be reviewed before its review date if any of these happen:
+This acceptance must be reviewed before its review date if any of these happen. A trigger only works if the risk owner hears about it, so each one names who finds out first and how it reaches the Chief Technology Officer.
 
-- A customer contract requires higher availability than 99.5 percent
-- The restore runbook test takes longer than 3 business days
-- Annual revenue grows past $20 million, making a second region more affordable
-- An Azure regional outage affects the platform
+| Trigger | Who hears first | How it reaches the CTO |
+|---|---|---|
+| The restore runbook test takes longer than 3 business days | Chief Technology Officer, who runs the test | Directly. The CTO owns the test |
+| An Azure regional outage affects the platform | Engineering on-call | The incident review template asks "Does this affect an accepted risk?" and the CTO reopens R-08 if it does |
+| A customer contract requires higher availability than 99.5 percent | VP of Sales | Contract review step: any availability promise above 99.5 percent needs CTO approval before signing |
+| Annual revenue grows past $20 million, making a second region more affordable | Chief Operating Officer, who runs finance | The quarterly finance close includes a check of the $20 million threshold, and the COO tells the CTO when it's crossed |
+
+Two of the four reach the risk owner on their own. The other two depend on people who never open the risk register, so they get a step in a process those people already follow.
 
 ## Actions while the risk is accepted
 
@@ -40,6 +44,9 @@ This acceptance must be reviewed before its review date if any of these happen:
 |---|---|---|
 | Test the restore runbook in a second region | Chief Technology Officer | March 31, 2027 |
 | Confirm geo-redundant backups are restorable | Chief Technology Officer | Every quarter |
+| Add the accepted risk question to the incident review template | Chief Technology Officer | January 31, 2027 |
+| Add CTO approval for availability promises above 99.5 percent to contract review | VP of Sales | January 31, 2027 |
+| Add the $20 million revenue check to the quarterly finance close | Chief Operating Officer | January 31, 2027 |
 
 ## Sign-off
 
